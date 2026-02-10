@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Alert</title>
+</head>
+<body>
+    <h1>Job Alert</h1>
+    <p>We have a new job opening for you!</p>
+
+    <form>
+        <h3>Candidate Information</h3>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone"><br><br>
+    
+    <select>
+        <option value="DevOps_engineer">DevOps Engineer</option>
+        <option value="Data_analyst">Data Analyst</option>
+        <option value="Prompt_engineer">Prompt Engineer</option>
+    </select>
+        
+        <label for="resume">Upload Resume:</label>
+        <input type="file" id="resume" name="resume"><br><br>
+
+    </form>
+
+    <button onclick="alert('You have selected a job!')">Apply Now</button>
+</body>
+</html>
